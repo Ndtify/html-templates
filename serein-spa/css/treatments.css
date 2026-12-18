@@ -1,0 +1,40 @@
+/* Treatments list */
+.pick{position:sticky;top:104px;z-index:20;margin-top:-35px;pointer-events:none}
+.pick .wrap{width:fit-content;display:flex;gap:6px;padding:10px;border-radius:99px;background:#fff;box-shadow:0 26px 46px -26px rgba(15,74,69,.6),0 0 0 1px rgba(15,74,69,.07);pointer-events:auto}
+.pick button{min-height:50px;padding:0 28px;border:0;border-radius:99px;background:none;color:var(--ink);font:600 16px/1 var(--body);cursor:pointer;transition:background .2s}
+.pick button:hover{background:var(--celadon)}
+.pick button[aria-pressed=true]{color:#fff;background:linear-gradient(180deg,#23796e,#135149)}
+.groups{padding-block:30px}
+.groups section{display:grid;grid-template-columns:1fr 1.45fr;gap:clamp(48px,7vw,104px);align-items:start;padding-block:clamp(56px,5.4vw,80px)}
+.groups section:nth-child(even){grid-template-columns:1.45fr 1fr}
+.groups section:nth-child(even) figure{order:1}
+.groups section[hidden]{display:none}
+.groups figure{position:sticky;top:200px}
+.groups figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px 32px 32px}
+.groups .wide img{aspect-ratio:1;border-radius:220px 220px 32px 32px}
+.groups .lead{margin-top:14px}
+.groups ul{margin-top:30px}
+.groups li{scroll-margin-top:80px;display:grid;grid-template-columns:1fr auto;gap:6px 32px;padding:28px 0;border-top:1px solid var(--line)}
+.groups li p{max-width:50ch;color:var(--soft)}
+.groups h3 a{text-decoration-thickness:1px;text-underline-offset:6px}
+.price{grid-column:2;grid-row:1/span 2;font:400 28px/1.15 var(--display);font-variant-numeric:tabular-nums;text-align:right}
+.price small{display:block;margin-top:6px;font:500 15px/1.3 var(--body);color:var(--soft)}
+.groups li .link{justify-self:start;color:var(--lotus);padding:8px 0}
+.know{background:var(--blush)}
+.know dl{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin:40px 0 0}
+.know dt{font:400 24px/1.25 var(--display);margin-bottom:10px}
+.know dd{margin:0;color:#65505a}
+@media(max-width:900px){
+  .open{min-height:536px;padding-bottom:64px}
+  .pick{top:82px}
+  .pick .wrap{max-width:calc(100% - 2*var(--gutter));gap:2px;padding:6px;overflow-x:auto;scrollbar-width:none}
+  .pick button{flex:none;min-height:48px;padding:0 clamp(7px,3.1vw,28px);font-size:15px}
+  .groups{padding-block:20px 12px}
+  .groups section,.groups section:nth-child(even){grid-template-columns:minmax(0,1fr);gap:32px;padding-block:44px}
+  .groups section:nth-child(even) figure{order:0}
+  .groups figure{position:static}
+  .groups figure img,.groups .wide img{aspect-ratio:auto;height:clamp(290px,52vw,420px);object-position:50% 40%;border-radius:170px 170px 28px 28px}
+  .groups ul{margin-top:22px}
+  .groups li{gap:6px 18px;padding:24px 0}
+  .know dl{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:30px}
+}

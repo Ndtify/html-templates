@@ -1,0 +1,41 @@
+/* Story */
+/* The title runs the full width on one line, with two even columns under it */
+.name .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,3vw,48px) clamp(48px,7vw,112px);padding-block:clamp(60px,6vw,100px) 72px}
+.name h1{grid-column:1/-1;font-size:clamp(72px,10.2vw,150px);line-height:.92;color:var(--cobalt)}
+.name figure{height:clamp(460px,50vw,820px)}
+.name img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.chef .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(48px,7vw,112px);align-items:start}
+.chef img{width:100%}
+.chef figure{position:sticky;top:120px}
+.chef .lead{margin:28px 0 22px;color:var(--indigo)}
+.chef p+p{margin-top:18px}
+.chef blockquote{margin:52px 0 14px;padding-top:54px;background:var(--wave) 0 0 repeat-x}
+.chef blockquote p{font:400 clamp(40px,4.2vw,64px)/1.08 var(--display);color:var(--cobalt);text-wrap:balance}
+.chef .who{font-size:16px;color:var(--soft)}
+.hands{display:grid;grid-template-columns:1.4fr 1fr;background:var(--cobalt);color:#fff}
+.hands img{width:100%;height:100%;min-height:600px;object-fit:cover}
+.hands>div{align-self:center;padding:72px max(var(--gutter),calc((100vw - 1320px)/2)) 72px clamp(48px,6vw,96px)}
+.hands p{margin-top:22px;color:#dfe7ff}
+.larder .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(48px,7vw,112px);align-items:center}
+.larder img{width:100%}
+.larder dl{margin-top:36px}
+.larder dl div{padding:20px 0;border-top:1px solid var(--line)}
+.larder dt{font-weight:600}
+.larder dd{margin-top:2px;color:var(--soft)}
+
+@media(max-width:900px){
+  .name .wrap,.hands,.larder .wrap{grid-template-columns:1fr}
+  .name .wrap{gap:18px;padding-block:44px 48px}
+  .name h1{font-size:clamp(50px,15.5vw,112px)}
+  .name figure{height:clamp(300px,80vw,600px)}
+  .chef .wrap,.larder .wrap{gap:44px}
+  .chef figure{position:static}
+  .chef .lead{margin:20px 0}
+  .chef blockquote{margin-top:40px}
+  .hands img{min-height:0}
+  .hands>div{padding:52px var(--gutter) 64px}
+  .larder dl{margin-top:24px}
+}
+@media(max-width:600px){
+  .chef .wrap{grid-template-columns:1fr}
+}

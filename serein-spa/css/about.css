@@ -1,0 +1,33 @@
+/* About */
+.story .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(48px,7vw,110px)}
+.story p+p{margin-top:20px}
+.person{background:var(--celadon)}
+.person .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(48px,7vw,110px);align-items:center}
+.person figure{padding-top:72px}
+.person img{width:100%;height:700px;object-fit:cover;object-position:50% 20%;border-radius:300px 300px 0 0}
+.person .words-of{padding-block:80px}
+.person blockquote{margin-bottom:34px}
+.person blockquote p{font:400 clamp(34px,3.5vw,50px)/1.18 var(--display);max-width:17ch}
+.person p{color:#35514c}.person blockquote p,.person strong{color:var(--ink)}
+.person .words-of>p+p{margin-top:16px;max-width:46ch}
+.person .btn{margin-top:34px}
+.rooms .grid{display:grid;grid-template-columns:1.5fr 1fr;gap:44px 32px;margin-top:44px}
+.rooms img{width:100%;object-fit:cover;border-radius:32px}
+.rooms figure:nth-child(1) img,.rooms figure:nth-child(3) img{aspect-ratio:16/10}
+.rooms figure:nth-child(2){grid-row:span 2;display:flex;flex-direction:column}
+.rooms figure:nth-child(2) img{flex:1;height:0;min-height:420px;border-radius:260px 260px 32px 32px}
+.rooms figcaption{margin-top:18px;color:var(--soft)}.rooms figcaption h3{color:var(--ink);margin-bottom:4px}
+.vows{background:linear-gradient(rgba(255,255,255,.4),rgba(255,255,255,.62)),url(../images/water.webp) center/cover}
+.vows ul{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;margin-top:40px}
+.vows h3{margin-bottom:10px}.vows p{color:#35514c}
+@media(max-width:900px){
+  .story .wrap,.person .wrap,.rooms .grid,.vows ul{grid-template-columns:minmax(0,1fr)}
+  .story .wrap{gap:24px}
+  .person .wrap{gap:48px}
+  .person .words-of{padding-block:72px 0}
+  .person figure{order:1;padding-top:0}
+  .person img{height:auto;aspect-ratio:1;border-radius:200px 200px 0 0}
+  .rooms .grid{gap:36px;margin-top:32px}
+  .rooms figure:nth-child(2) img{flex:none;height:auto;min-height:0;aspect-ratio:1;border-radius:200px 200px 28px 28px}
+  .vows ul{gap:28px;margin-top:30px}
+}

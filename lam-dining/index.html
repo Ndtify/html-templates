@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lam | Modern Vietnamese dining</title>
+<meta name="description" content="A modern Vietnamese restaurant in Old Market. Charcoal prawns, sixteen-hour pho and plates to share, served on hand-painted blue and white porcelain.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lam">
+<meta property="og:title" content="Lam | Modern Vietnamese dining">
+<meta property="og:description" content="A modern Vietnamese restaurant in Old Market. Charcoal prawns, sixteen-hour pho and plates to share, served on hand-painted blue and white porcelain.">
+<meta property="og:image" content="images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dining room with a hand-painted blue and white tile mural and kumquat trees">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f6fb">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='23' fill='%232445b0'/%3E%3Cpath fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' d='M11 28c4-7 9-7 13 0s9 7 13 0'/%3E%3Ccircle cx='31' cy='15' r='4.500' fill='%23f7a325'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Viaoda+Libre&display=swap">
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <nav id="nav" aria-label="Main">
+      <a href="menu.html">Menu</a>
+      <a href="tasting.html">Six plates</a>
+      <a href="story.html">Story</a>
+      <a href="private-dining.html">Private dining</a>
+      <a class="call" href="tel:+15555550167">(555) 555-0167</a>
+    </nav>
+    <a class="brand" href="index.html" aria-label="Lam, home"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.500" fill="#fff" stroke="#2445b0" stroke-width="2"/><circle cx="24" cy="24" r="17.500" fill="none" stroke="#2445b0" stroke-width="1"/><path fill="none" stroke="#2445b0" stroke-width="2.600" stroke-linecap="round" d="M13 27c3.500-6 7.500-6 11 0s7.500 6 11 0"/><circle cx="30" cy="17.500" r="3.200" fill="#f7a325"/></svg>Lam</a>
+    <div class="side">
+      <a href="tel:+15555550167">(555) 555-0167</a>
+      <a class="btn" href="reserve.html">Reserve<span>&nbsp;a table</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <div class="say">
+        <h1>Dinner comes round</h1>
+        <p class="lead">Order a few plates, turn the table, share everything. Modern Vietnamese cooking on hand-painted blue and white.</p>
+        <div class="acts"><a class="btn" href="reserve.html">Reserve a table</a><a class="link" href="menu.html">Read the menu</a></div>
+      </div>
+      <div class="now">
+        <div class="turn">
+          <button type="button" data-step="-1" aria-label="Previous dish"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+          <button type="button" data-step="1" aria-label="Next dish"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        </div>
+        <div aria-live="polite">
+          <p class="dish"><span id="d-name">River prawns, kumquat caramel</span> <b id="d-price">$24</b></p>
+          <p id="d-text">Grilled in the shell, then glazed with kumquat and fish sauce until they shine.</p>
+        </div>
+      </div>
+    </div>
+    <div class="table" role="group" aria-label="Six dishes on a turning table">
+      <div class="wheel">
+        <button type="button" tabindex="-1" class="plate on" style="--i:0" aria-label="Show River prawns, kumquat caramel" data-name="River prawns, kumquat caramel" data-price="$24" data-text="Grilled in the shell, then glazed with kumquat and fish sauce until they shine."><img src="images/plate-prawns.webp" width="1000" height="1000" alt="" fetchpriority="high"></button>
+        <button type="button" tabindex="-1" class="plate" style="--i:1" aria-label="Show Short rib pho" data-name="Short rib pho" data-price="$22" data-text="Sixteen-hour broth, rosy short rib, fresh rice noodles."><img src="images/plate-pho.webp" width="1000" height="1000" alt="" fetchpriority="auto"></button>
+        <button type="button" tabindex="-1" class="plate" style="--i:2" aria-label="Show Turmeric fish with dill" data-name="Turmeric fish with dill" data-price="$28" data-text="White fish, a whole bunch of dill, roasted peanuts. A Hanoi favourite."><img src="images/plate-fish.webp" width="1000" height="1000" alt="" fetchpriority="auto"></button>
+        <button type="button" tabindex="-1" class="plate" style="--i:3" aria-label="Show Pomelo and banana blossom" data-name="Pomelo and banana blossom" data-price="$15" data-text="Pink pomelo, mint, toasted coconut and crisp shallots."><img src="images/plate-salad.webp" width="1000" height="1000" alt="" fetchpriority="auto"></button>
+        <button type="button" tabindex="-1" class="plate" style="--i:4" aria-label="Show Caramelised lotus root" data-name="Caramelised lotus root" data-price="$18" data-text="King oyster mushrooms, green peppercorns, dark soy caramel."><img src="images/plate-lotus.webp" width="1000" height="1000" alt="" fetchpriority="auto"></button>
+        <button type="button" tabindex="-1" class="plate" style="--i:5" aria-label="Show Coconut cream, candied kumquat" data-name="Coconut cream, candied kumquat" data-price="$12" data-text="Cold and smooth, with pandan crumble."><img src="images/plate-coconut.webp" width="1000" height="1000" alt="" fetchpriority="auto"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="ask">
+    <form class="wrap" action="reserve.html">
+      <p>
+        <label for="a-size">A table for</label> <span class="choice"><span aria-hidden="true">2 people</span><select id="a-size" name="size"><option value="1">1 person</option><option value="2" selected>2 people</option><option value="3">3 people</option><option value="4">4 people</option><option value="5">5 people</option><option value="6">6 people</option><option value="7">7 people</option><option value="8">8 people</option></select></span>
+        <label for="a-date">on</label> <span class="choice"><span aria-hidden="true">tonight</span><select id="a-date" name="date"></select></span>
+        <label for="a-time">at</label> <span class="choice"><span aria-hidden="true">7:00 pm</span><select id="a-time" name="time"><option>5:00 pm</option><option>5:30 pm</option><option>6:00 pm</option><option>6:30 pm</option><option selected>7:00 pm</option><option>7:30 pm</option><option>8:00 pm</option><option>8:30 pm</option><option>9:00 pm</option></select></span>
+      </p>
+      <button class="btn">Find a table</button>
+    </form>
+  </section>
+
+  <section class="room">
+    <figure><img src="images/room.webp" width="2560" height="1440" alt="Dining room with a blue and white tile mural of lotus and cranes, round tables and kumquat trees" loading="lazy"></figure>
+    <div class="wrap">
+      <h2>Lam means blue</h2>
+      <div>
+        <p class="lead">It is also the name for blue and white porcelain, the kind that sits on every grandmother’s shelf in Vietnam. Ours is on the table, on the walls and in the cooking: clear, bright, nothing hidden.</p>
+        <a class="link" href="story.html">Read our story</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tiles" aria-labelledby="tiles-h">
+    <div class="word first"><h2 id="tiles-h">Three places to sit</h2><p>Same kitchen, same menu. Choose the mood.</p></div>
+    <figure class="wide"><img src="images/counter.webp" width="2100" height="1400" alt="Long indigo stone counter with eight stools facing the open kitchen" loading="lazy"></figure>
+    <a class="word" href="reserve.html?seat=counter"><h3>The counter</h3><p>Eight stools in front of the charcoal. Best for one or two, up to four.</p><span class="link">Reserve the counter</span></a>
+    <a class="word gold" href="reserve.html?seat=courtyard"><h3>The courtyard</h3><p>White walls, kumquat trees and the last of the daylight.</p><span class="link">Reserve outside</span></a>
+    <figure class="wide"><img src="images/courtyard.webp" width="2100" height="1400" alt="Courtyard with kumquat trees in blue and white pots and round marble tables" loading="lazy"></figure>
+    <a class="word pale" href="reserve.html?seat=main"><h3>The main room</h3><p>Round tables, a turning centre, and the crane wall. Made for sharing.</p><span class="link">Reserve the main room</span></a>
+  </section>
+
+  <section class="six band">
+    <div class="wrap">
+      <div class="head">
+        <h2>Six plates, one evening</h2>
+        <div><p class="lead">Too many good things to choose from? The kitchen sends out six, one after another, for the whole table. $95 each.</p><a class="link" href="tasting.html">See the six plates</a></div>
+      </div>
+      <ol>
+        <li><img src="images/plate-salad.webp" width="1000" height="1000" alt="" loading="lazy"><span>Pomelo and banana blossom</span></li>
+        <li><img src="images/plate-prawns.webp" width="1000" height="1000" alt="" loading="lazy"><span>River prawns</span></li>
+        <li><img src="images/plate-lotus.webp" width="1000" height="1000" alt="" loading="lazy"><span>Caramelised lotus root</span></li>
+        <li><img src="images/plate-fish.webp" width="1000" height="1000" alt="" loading="lazy"><span>Turmeric fish with dill</span></li>
+        <li><img src="images/plate-pho.webp" width="1000" height="1000" alt="" loading="lazy"><span>Short rib pho</span></li>
+        <li><img src="images/plate-coconut.webp" width="1000" height="1000" alt="" loading="lazy"><span>Coconut cream</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="paint band">
+    <div class="wrap">
+      <figure><img src="images/painting.webp" width="2100" height="1400" alt="Hands painting a cobalt blue lotus scroll on the rim of a white plate" loading="lazy"></figure>
+      <div>
+        <h2>Turn your plate over</h2>
+        <p>Every plate here is painted by hand in one village outside Hanoi. No two match. The painter signs the back, so once you have finished your dinner, have a look and see who made it.</p>
+        <p>Chips happen. We mend them with gold lacquer and put them back to work.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="close">
+    <img src="images/feast.webp" width="2560" height="1440" alt="" loading="lazy">
+    <div class="wrap">
+      <h2>Come hungry, bring friends</h2>
+      <p>Wednesday to Monday from 5 pm, and for lunch at weekends. We keep a few tables for walk-ins every night.</p>
+      <a class="btn" href="reserve.html">Reserve a table</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html" aria-label="Lam, home"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.500" fill="#fff" stroke="#2445b0" stroke-width="2"/><circle cx="24" cy="24" r="17.500" fill="none" stroke="#2445b0" stroke-width="1"/><path fill="none" stroke="#2445b0" stroke-width="2.600" stroke-linecap="round" d="M13 27c3.500-6 7.500-6 11 0s7.500 6 11 0"/><circle cx="30" cy="17.500" r="3.200" fill="#f7a325"/></svg>Lam</a>
+        <p>Modern Vietnamese cooking, served on blue and white plates painted by hand.</p>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <ul><li>42 Kiln Street, Old Market</li><li><a href="tel:+15555550167">(555) 555-0167</a></li><li><a href="mailto:table@lamdining.example">table@lamdining.example</a></li></ul>
+      </div>
+      <div>
+        <h2>Open</h2>
+        <ul><li>Wednesday to Monday, 5 to 10:30&nbsp;pm</li><li>Weekend lunch, 11:30 am to 2:30&nbsp;pm</li><li>Closed on Tuesdays</li></ul>
+      </div>
+      <div>
+        <h2>Look around</h2>
+        <ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="tasting.html">Six plates</a></li>
+          <li><a href="story.html">Story</a></li>
+          <li><a href="private-dining.html">Private dining</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="end">
+      <p>© 2026 Lam</p>
+      <p>Like this design? <a href="https://ndtify.com" target="_blank" rel="noopener">Get yours built by NDTify</a></p>
+    </div>
+  </div>
+</footer>
+<script src="js/common.js" defer></script>
+<script src="js/home.js" defer></script>
+</body>
+</html>

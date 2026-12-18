@@ -1,0 +1,10 @@
+# macOS, editors, logs
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Secrets
+.env*
+*.pem
+*.key

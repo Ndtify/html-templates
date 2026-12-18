@@ -1,0 +1,133 @@
+/* Home page */
+.hero{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:min(100svh - 86px,880px);padding-top:120px;background:var(--mist)}
+.hero>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:100% 60%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(255,255,255,.88) 28%,rgba(255,255,255,.5) 47%,rgba(255,255,255,0) 64%)}
+.hero .say{margin-block:auto;padding-block:20px 40px}
+.hero h1{max-width:10ch;font-size:clamp(54px,6.5vw,98px)}
+.hero p{max-width:38ch;margin:28px 0 38px;font-size:20px;color:#2f4d48}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:18px 32px}
+.quick{display:grid;grid-template-columns:1.5fr 1fr 1fr auto;gap:20px;align-items:end;padding:28px 30px;margin-bottom:-62px;border-radius:30px;background:#fff;box-shadow:0 40px 70px -36px rgba(15,74,69,.45),0 0 0 1px rgba(15,74,69,.06)}
+.quick label{display:block;margin-bottom:7px}
+
+.intro{padding-top:calc(clamp(88px,9.5vw,148px) + 72px)}
+.intro .wrap{display:grid;grid-template-columns:5fr 7fr;gap:clamp(48px,6vw,96px);align-items:center}
+.intro figure{margin-right:var(--edge)}
+.intro img{width:100%;height:600px;object-fit:cover;object-position:100% 50%;border-radius:260px 0 0 32px}
+.intro .lead{margin:26px 0 30px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);gap:30px;margin:44px 0 0;padding-top:30px;border-top:1px solid var(--line)}
+.facts div{min-width:min-content}
+.facts dt{font:400 clamp(34px,3.1vw,44px)/1 var(--display);color:var(--jade-2);white-space:nowrap}
+.facts dd{margin:10px 0 0;font-size:16px;line-height:1.4;color:var(--soft)}
+
+/* Treatments: six pictures, the one under the pointer opens wider. Narrower screens swipe through them */
+.rituals{background:var(--celadon)}
+.rituals .head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:52px}
+.panels{display:flex;gap:16px}
+@media(min-width:1081px){
+  .panels li{flex:1 1 0;transition:flex-grow .7s cubic-bezier(.22,1,.36,1)}
+  .panels li.on{flex-grow:2.65}
+  .panels li.on h3{color:var(--jade-2)}
+}
+.panels a{display:block;text-decoration:none}
+.panels .frame{display:block;height:500px;border-radius:28px;overflow:hidden;box-shadow:0 30px 46px -34px rgba(15,74,69,.6)}
+.panels img{width:100%;height:100%;object-fit:cover}
+.panels small{display:block;margin:18px 0 6px;font-size:16px;line-height:1.5;white-space:nowrap;color:#3c5a54}
+.panels h3{min-height:3.75em;font-size:22px}
+
+.visit{background:linear-gradient(rgba(255,255,255,.4),rgba(255,255,255,.62)),url(../images/water.webp) center/cover}
+.visit .head{display:grid;grid-template-columns:1fr 1fr;gap:88px;align-items:end}
+.visit .lead{color:#35514c}
+.flow{display:grid;grid-template-columns:1fr 1fr 1.5fr 1fr;margin-top:76px}
+.flow li{position:relative;padding:38px 36px 0 0;border-top:2px solid var(--jade-2)}
+.flow li::before{content:"";position:absolute;top:-10px;left:0;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 2px var(--jade-2)}
+.flow b{display:block;font:400 40px/1 var(--display);color:var(--jade-2)}
+.flow h3{margin:22px 0 8px}
+.flow p{font-size:16px;line-height:1.55;color:#35514c}
+.flow .main{border-color:var(--lotus)}
+.flow .main::before{background:var(--lotus);box-shadow:0 0 0 6px rgba(184,50,95,.16)}
+.flow .main b{color:var(--lotus)}
+
+.herbs .wrap{display:grid;grid-template-columns:7fr 5fr;gap:clamp(48px,6vw,96px);align-items:center}
+.herbs figure{margin-left:var(--edge)}
+.herbs img{width:100%;height:620px;object-fit:cover;border-radius:0 260px 32px 0}
+.herbs .lead{margin-top:20px}
+.herbs dl{margin:34px 0 0}
+.herbs dl div{display:grid;grid-template-columns:9em 1fr;gap:20px;padding:16px 0;border-top:1px solid var(--line)}
+.herbs dt{font-weight:600}.herbs dd{margin:0;color:var(--soft)}
+
+.gift{background:var(--blush)}
+.gift .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(48px,7vw,110px);align-items:center}
+.gift .lead{margin:20px 0 30px;color:#65505a}
+.stage{perspective:1200px;padding:20px}
+.card{--x:70%;--y:20%;position:relative;overflow:hidden;aspect-ratio:1.586;max-width:580px;margin-inline:auto;padding:7%;border-radius:26px;display:flex;flex-direction:column;justify-content:space-between;color:var(--jade);
+  background:linear-gradient(rgba(206,232,222,.45),rgba(206,232,222,.45)),url(../images/water.webp) center/cover;box-shadow:inset 0 0 0 1px rgba(255,255,255,.9),0 50px 70px -38px rgba(15,74,69,.6),0 14px 24px -14px rgba(15,74,69,.3);transform:rotateX(var(--rx,7deg)) rotateY(var(--ry,13deg)) rotateZ(2deg);transition:transform .35s ease-out}
+.card::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--x) var(--y),rgba(255,255,255,.95),rgba(255,255,255,0) 44%)}
+.card>*{position:relative;z-index:1}
+.card .worth{font:400 clamp(52px,6vw,84px)/1 var(--display)}
+.card .note{font-size:17px;font-weight:600}
+.gift fieldset{display:flex;flex-wrap:wrap;gap:10px;border:0;padding:0;margin:0 0 26px}
+.gift legend{font-weight:600;font-size:15px;margin-bottom:10px;padding:0}
+.gift fieldset label{position:relative;cursor:pointer}
+.gift fieldset input{position:absolute;inset:0;opacity:0;min-height:0;height:100%;cursor:pointer}
+.gift fieldset label span{display:grid;place-items:center;min-width:88px;min-height:52px;border-radius:99px;background:#fff;font-size:17px;box-shadow:inset 0 0 0 1px #ecc9d4}
+.gift input:checked+span{background:var(--jade);color:#fff;box-shadow:none}
+.gift input:focus-visible+span{outline:3px solid var(--lotus);outline-offset:3px}
+.send{display:flex;gap:12px;margin-top:7px}
+.send input{flex:1;border-color:#e3bcc9}
+#gift-note{margin-top:14px;color:#65505a}#gift-note:empty{display:none}
+
+.words{text-align:center}
+.words .big{margin:44px auto 72px}
+.words .big p{max-width:22ch;margin-inline:auto;font:400 clamp(36px,4.1vw,60px)/1.16 var(--display);text-wrap:balance}
+.words figcaption{margin-top:20px;font-size:16px;color:var(--soft)}
+.words .pair{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.words .pair figure{padding:44px 48px;border-radius:30px;background:var(--mist);font-size:20px}
+.words .pair p{margin-inline:auto;max-width:36ch}
+.sample{margin:32px auto 0;font-size:15px;color:var(--soft)}
+@media(max-width:1080px){
+  .panels{overflow-x:auto;margin-inline:calc(var(--gutter)*-1);padding:0 var(--gutter) 44px;scroll-padding-inline:var(--gutter);scroll-snap-type:x proximity;scrollbar-width:none}
+  .panels::-webkit-scrollbar{display:none}
+  .panels li{flex:0 0 min(64vw,270px);scroll-snap-align:start}
+  .panels .frame{height:340px}
+  .panels h3{min-height:0}
+  .rituals.band{padding-bottom:44px}
+}
+@media(max-width:900px){
+  .hero{--pic:max(400px,58vw);min-height:0;padding-top:0;background:#fff}
+  .hero>img{height:var(--pic);object-position:84% 60%}
+  .hero::after{background:linear-gradient(180deg,rgba(255,255,255,0) calc(var(--pic)*.5),#fff calc(var(--pic) - 6px))}
+  .hero .say{margin:0 auto;padding-block:calc(var(--pic) - 64px) 40px}
+  .hero h1{font-size:clamp(44px,14vw,64px)}
+  .hero p{margin:18px 0 28px;font-size:18px}
+  .quick{grid-template-columns:repeat(2,1fr);gap:16px 12px;padding:22px 20px;margin-bottom:0;border-radius:26px}
+  .quick>:first-child,.quick .btn{grid-column:1/-1}
+  .quick input,.quick select{padding-left:14px}
+  .intro.band{padding-top:72px}
+  .intro .wrap,.visit .head,.herbs .wrap,.gift .wrap,.words .pair{grid-template-columns:minmax(0,1fr)}
+  .intro .wrap,.herbs .wrap,.gift .wrap{gap:44px}
+  .intro img,.herbs img{height:clamp(320px,62vw,460px)}
+  .intro img{border-radius:170px 0 0 28px}
+  .herbs img{border-radius:0 170px 28px 0}
+  .facts{gap:22px;margin-top:34px}.facts dd{font-size:15px}
+  .visit .head{gap:18px}
+  /* The visit reads down the page, so its line turns upright */
+  .flow{grid-template-columns:minmax(0,1fr);margin-top:44px}
+  .flow li{margin-left:9px;padding:0 0 38px 30px;border-top:0;border-left:2px solid var(--jade-2)}
+  .flow li:last-child{padding-bottom:0}
+  .flow li::before{top:8px;left:-10px}
+  .flow b{font-size:34px}.flow h3{margin-top:10px}
+  .flow .main{border-color:var(--lotus)}
+  .stage{padding:6px 0}
+  .words .big{margin:32px auto 48px}
+  .words .pair{gap:16px}
+  .words .pair figure{padding:32px 26px;font-size:18px}
+}
+@media(max-width:560px){
+  .rituals .head{display:block;margin-bottom:34px}.rituals .head .link{display:inline-block;margin-top:16px}
+  .herbs dl div{grid-template-columns:7.5em 1fr;gap:16px}
+  .gift fieldset label{flex:1}.gift fieldset label span{min-width:0}
+  .send{flex-direction:column}
+}
+@media(max-width:350px){
+  .quick{grid-template-columns:minmax(0,1fr)}
+}

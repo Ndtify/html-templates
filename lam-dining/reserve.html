@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reserve a table | Lam</title>
+<meta name="description" content="Book a table at Lam for 1 to 8 people. Dinner Wednesday to Monday, lunch at weekends.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lam">
+<meta property="og:title" content="Reserve a table | Lam">
+<meta property="og:description" content="Book a table at Lam for 1 to 8 people. Dinner Wednesday to Monday, lunch at weekends.">
+<meta property="og:image" content="images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dining room with a hand-painted blue and white tile mural and kumquat trees">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f6fb">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='23' fill='%232445b0'/%3E%3Cpath fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' d='M11 28c4-7 9-7 13 0s9 7 13 0'/%3E%3Ccircle cx='31' cy='15' r='4.500' fill='%23f7a325'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Viaoda+Libre&display=swap">
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/reserve.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <nav id="nav" aria-label="Main">
+      <a href="menu.html">Menu</a>
+      <a href="tasting.html">Six plates</a>
+      <a href="story.html">Story</a>
+      <a href="private-dining.html">Private dining</a>
+      <a class="call" href="tel:+15555550167">(555) 555-0167</a>
+    </nav>
+    <a class="brand" href="index.html" aria-label="Lam, home"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.500" fill="#fff" stroke="#2445b0" stroke-width="2"/><circle cx="24" cy="24" r="17.500" fill="none" stroke="#2445b0" stroke-width="1"/><path fill="none" stroke="#2445b0" stroke-width="2.600" stroke-linecap="round" d="M13 27c3.500-6 7.500-6 11 0s7.500 6 11 0"/><circle cx="30" cy="17.500" r="3.200" fill="#f7a325"/></svg>Lam</a>
+    <div class="side">
+      <a href="tel:+15555550167">(555) 555-0167</a>
+      <a class="btn" href="reserve.html" aria-current="page">Reserve<span>&nbsp;a table</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="book">
+    <form class="wrap" id="book" novalidate>
+      <div class="steps">
+        <h1>Reserve a table</h1>
+        <fieldset class="size">
+          <legend>How many?</legend>
+          <div><label><input type="radio" name="size" value="1"><span>1</span></label><label><input type="radio" name="size" value="2" checked><span>2</span></label><label><input type="radio" name="size" value="3"><span>3</span></label><label><input type="radio" name="size" value="4"><span>4</span></label><label><input type="radio" name="size" value="5"><span>5</span></label><label><input type="radio" name="size" value="6"><span>6</span></label><label><input type="radio" name="size" value="7"><span>7</span></label><label><input type="radio" name="size" value="8"><span>8</span></label></div>
+          <p class="note">More than eight? <a href="private-dining.html">See private dining</a>.</p>
+        </fieldset>
+        <fieldset class="days"><legend>Which day?</legend><div id="days"></div></fieldset>
+        <fieldset class="extra"><legend>Menu</legend><label><input type="checkbox" name="six" value="1"><span>Six plates for the whole table, $95 each. Sittings at 6:00 and 8:00 pm.</span></label></fieldset>
+        <fieldset class="times">
+          <legend>What time?</legend>
+          <div class="lunch" hidden><h2>Lunch</h2><div><label><input type="radio" name="time" value="11:30 am"><span>11:30 am</span></label><label><input type="radio" name="time" value="12:00 pm"><span>12:00 pm</span></label><label><input type="radio" name="time" value="12:30 pm"><span>12:30 pm</span></label><label><input type="radio" name="time" value="1:00 pm"><span>1:00 pm</span></label><label><input type="radio" name="time" value="1:30 pm"><span>1:30 pm</span></label></div></div>
+          <div><h2>Dinner</h2><div><label><input type="radio" name="time" value="5:00 pm"><span>5:00 pm</span></label><label><input type="radio" name="time" value="5:30 pm"><span>5:30 pm</span></label><label><input type="radio" name="time" value="6:00 pm"><span>6:00 pm</span></label><label><input type="radio" name="time" value="6:30 pm"><span>6:30 pm</span></label><label><input type="radio" name="time" value="7:00 pm" checked><span>7:00 pm</span></label><label><input type="radio" name="time" value="7:30 pm"><span>7:30 pm</span></label><label><input type="radio" name="time" value="8:00 pm"><span>8:00 pm</span></label><label><input type="radio" name="time" value="8:30 pm"><span>8:30 pm</span></label><label><input type="radio" name="time" value="9:00 pm"><span>9:00 pm</span></label></div></div>
+        </fieldset>
+        <fieldset class="seats">
+          <legend>Where?</legend>
+          <div><label><input type="radio" name="seat" value="main" data-name="The main room" checked><span><img src="images/room.webp" width="2560" height="1440" alt="" loading="lazy"><b>The main room</b><small>By the crane wall</small></span></label><label><input type="radio" name="seat" value="counter" data-name="The counter"><span><img src="images/counter.webp" width="2100" height="1400" alt="" loading="lazy"><b>The counter</b><small>By the charcoal, up to 4</small></span></label><label><input type="radio" name="seat" value="courtyard" data-name="The courtyard"><span><img src="images/courtyard.webp" width="2100" height="1400" alt="" loading="lazy"><b>The courtyard</b><small>Outside, under the kumquats</small></span></label></div>
+        </fieldset>
+        <fieldset class="you">
+          <legend>Your details</legend>
+          <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+          <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div><label for="more">Allergies or a birthday? (optional)</label><input id="more" name="more"></div>
+        </fieldset>
+      </div>
+      <aside class="ticket">
+        <div class="face">
+          <div class="ask">
+            <h2>Your table</h2>
+            <p class="big" id="t-size">2 people</p>
+            <dl>
+              <div><dt>Day</dt><dd id="t-day"></dd></div>
+              <div><dt>Time</dt><dd id="t-time">7:00 pm</dd></div>
+              <div><dt>Place</dt><dd id="t-seat">The main room</dd></div>
+              <div><dt>Menu</dt><dd id="t-menu">Order at the table</dd></div>
+            </dl>
+            <p class="err" id="err" role="alert"></p>
+            <button class="btn">Reserve</button>
+            <p class="note">We hold tables for 15 minutes. Free to cancel up to 4 hours before.</p>
+          </div>
+          <div class="done" id="done" tabindex="-1" hidden>
+            <h2>See you soon, <span id="d-who"></span></h2>
+            <p id="d-text"></p>
+            <p class="note">This is a demo form, so nothing was sent.</p>
+            <button class="btn" type="button" id="again">Change something</button>
+          </div>
+        </div>
+      </aside>
+    </form>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html" aria-label="Lam, home"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.500" fill="#fff" stroke="#2445b0" stroke-width="2"/><circle cx="24" cy="24" r="17.500" fill="none" stroke="#2445b0" stroke-width="1"/><path fill="none" stroke="#2445b0" stroke-width="2.600" stroke-linecap="round" d="M13 27c3.500-6 7.500-6 11 0s7.500 6 11 0"/><circle cx="30" cy="17.500" r="3.200" fill="#f7a325"/></svg>Lam</a>
+        <p>Modern Vietnamese cooking, served on blue and white plates painted by hand.</p>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <ul><li>42 Kiln Street, Old Market</li><li><a href="tel:+15555550167">(555) 555-0167</a></li><li><a href="mailto:table@lamdining.example">table@lamdining.example</a></li></ul>
+      </div>
+      <div>
+        <h2>Open</h2>
+        <ul><li>Wednesday to Monday, 5 to 10:30&nbsp;pm</li><li>Weekend lunch, 11:30 am to 2:30&nbsp;pm</li><li>Closed on Tuesdays</li></ul>
+      </div>
+      <div>
+        <h2>Look around</h2>
+        <ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="tasting.html">Six plates</a></li>
+          <li><a href="story.html">Story</a></li>
+          <li><a href="private-dining.html">Private dining</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="end">
+      <p>© 2026 Lam</p>
+      <p>Like this design? <a href="https://ndtify.com" target="_blank" rel="noopener">Get yours built by NDTify</a></p>
+    </div>
+  </div>
+</footer>
+<script src="js/common.js" defer></script>
+<script src="js/reserve.js" defer></script>
+</body>
+</html>

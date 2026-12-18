@@ -1,0 +1,68 @@
+/* Menu: the plate stays beside the list and changes with the dish */
+.title .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(48px,7vw,112px);align-items:end;padding-block:clamp(64px,7vw,104px) 64px}
+.title h1{color:var(--cobalt)}
+.card{padding-bottom:clamp(96px,10vw,152px)}
+.card .wrap{display:grid;grid-template-columns:minmax(0,5fr) 7fr;gap:clamp(48px,6vw,96px);align-items:start}
+.card aside{position:sticky;top:112px}
+#show{position:relative}
+#show img{width:min(100%,62svh);margin-inline:auto;border-radius:50%;box-shadow:var(--lift)}
+#show img.in{animation:serve .7s cubic-bezier(.2,.9,.2,1)}
+@keyframes serve{from{transform:rotate(-50deg) scale(.9)}}
+#show figcaption{margin-top:20px;text-align:center;font-weight:500}
+.card nav{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;justify-items:start;gap:6px 22px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.card nav a{padding:6px 0;font-size:16px;text-decoration:none;color:var(--soft);border-bottom:2px solid transparent}
+.card nav a:focus-visible{outline:0;color:var(--indigo);border-color:var(--cobalt);box-shadow:0 2px 0 var(--cobalt)}
+.card nav a:hover{color:var(--indigo)}
+.card nav .on{color:var(--indigo);font-weight:600;border-color:var(--kumquat)}
+.list{padding:clamp(32px,4vw,60px);background:#fff;box-shadow:var(--lift)}
+.list section{padding-top:56px}
+.list section[hidden]{display:none}
+.thumb{display:none}
+.list h2{padding-bottom:26px;background:var(--wave) 0 100% repeat-x;font-size:46px}
+.list li{display:grid;grid-template-columns:1fr auto;gap:4px 28px;padding:22px 0;border-bottom:1px solid var(--line)}
+.list li:last-child{border:0}
+.list li[hidden]{display:none}
+.list h3{font:600 19px/1.4 var(--body)}
+.list h3 button{padding:0;border:0;background:none;font:inherit;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:var(--kumquat);text-decoration-thickness:2px;text-underline-offset:6px}
+.list h3 .on{color:var(--cobalt)}
+.list b{font-weight:600;font-size:19px;font-variant-numeric:tabular-nums}
+.list li p{max-width:48ch;color:var(--soft)}
+.list small{display:block;font-size:15px;color:var(--peel)}
+.diet{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.diet legend{margin-bottom:12px}
+.diet label{position:relative;cursor:pointer}
+.diet input{position:absolute;inset:0;height:100%;min-height:0;opacity:0;cursor:pointer}
+.diet span{display:block;padding:11px 18px;border:1px solid #9fb0d8;border-radius:3px;font-weight:500}
+.diet input:hover+span{background:var(--wash)}
+.diet input:checked+span{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.diet input:focus-visible+span{outline:3px solid var(--kumquat);outline-offset:2px}
+#count{width:100%;margin-top:6px;font-size:15px;color:var(--soft)}
+.note{margin-top:34px;padding-top:26px;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
+
+@media(min-width:901px) and (max-width:1060px){
+  .card nav{grid-template-columns:repeat(2,auto)}
+}
+
+@media(max-width:900px){
+  html{scroll-padding-top:110px}
+  .title .wrap{grid-template-columns:1fr;gap:16px;padding-block:44px 32px}
+  .card{padding-bottom:0}
+  .card .wrap{display:block;width:auto}
+  /* The sticky links belong to the whole card now, not to the column that held them */
+  .card aside{display:contents}
+  #show img{width:min(72vw,400px)}
+  .card nav{position:sticky;top:68px;z-index:5;display:flex;justify-content:flex-start;gap:26px;margin-top:28px;padding:4px var(--gutter);overflow-x:auto;scrollbar-width:none;background:var(--porcelain);border-bottom:1px solid var(--line)}
+  .card nav a{flex:none;padding:12px 0 9px;white-space:nowrap}
+  .list{padding:32px var(--gutter) 72px;box-shadow:none}
+  .note{max-width:none}
+  .list section{padding-top:48px}
+  .list h2{font-size:40px}
+  .list li{gap:4px 18px}
+  /* Small plates sit next to their dishes: the big one above has scrolled away */
+  .list li:has(.thumb){grid-template-columns:clamp(58px,19vw,76px) 1fr auto}
+  .thumb{display:block;grid-row:span 2;width:100%;border-radius:50%}
+  .list li p{grid-column:1/-1}
+  .list .thumb~p{grid-column:2/-1}
+  .list h3 button{margin-block:-9px;padding-block:9px;text-decoration:none}
+  .list h3 button:focus-visible{outline:0;text-decoration:underline 3px var(--cobalt)}
+}

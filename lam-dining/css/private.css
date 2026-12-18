@@ -1,0 +1,59 @@
+/* Private dining */
+.open{display:grid;grid-template-columns:1.6fr 1fr;background:var(--indigo);color:var(--on-indigo)}
+.open figure{position:relative;min-height:clamp(560px,100svh - 88px,800px)}
+.open img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.open .say{align-self:center;padding:72px max(var(--gutter),calc((100vw - 1320px)/2)) 72px clamp(40px,4vw,64px)}
+.open h1{font-size:clamp(56px,5.6vw,88px)}
+.open .lead{margin:24px 0 34px;color:var(--on-indigo-soft)}
+.plan form{display:grid;grid-template-columns:1fr 1fr;gap:56px clamp(48px,7vw,112px);margin-top:48px}
+.size{display:grid;grid-template-columns:1fr auto;align-items:end;gap:8px 20px}
+.size label{font-size:17px}
+#g-out{font:400 104px/.8 var(--display);color:var(--cobalt);font-variant-numeric:lining-nums}
+.size input{grid-column:1/-1;min-height:44px;padding:0;border:0;background:none;accent-color:var(--cobalt);cursor:pointer}
+.size input:focus-visible{outline-offset:0}
+.ends{grid-column:1/-1;display:flex;justify-content:space-between;font-size:15px;color:var(--soft)}
+.menus{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.menus legend{margin-bottom:12px;font-size:17px}
+.menus label{position:relative;cursor:pointer}
+.menus input{position:absolute;inset:0;height:100%;min-height:0;opacity:0;cursor:pointer}
+.menus span{display:block;height:100%;padding:20px;border:1px solid #9fb0d8;border-radius:3px;background:#fff;font-weight:400;font-size:16px;line-height:1.5;color:var(--soft)}
+.menus b{display:block;margin-bottom:4px;font-weight:600;font-size:17px;color:var(--indigo)}
+.menus input:checked+span{border-color:var(--cobalt);box-shadow:inset 0 0 0 1px var(--cobalt);background:var(--wash)}
+.menus input:focus-visible+span{outline:3px solid var(--kumquat);outline-offset:2px}
+.fit{align-self:start;padding:40px;background:var(--cobalt);color:#fff}
+.fit h3{font-size:44px}
+.fit p{margin-top:12px;color:#dfe7ff}
+.fit .sum{margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,.3)}
+.fit .sum b{display:block;font:400 60px/1.1 var(--display);color:#fff}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.who label{display:block;margin-bottom:7px}
+.who .full{grid-column:1/-1}
+.send{display:flex;align-items:center;gap:22px}
+#p-note{font-size:16px;font-weight:500}
+.rooms{background:#fff}
+.set{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:48px}
+.set img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.set h3{margin:22px 0 6px}
+.set p{max-width:34ch;color:var(--soft)}
+
+@media(max-width:900px){
+  .open,.plan form{grid-template-columns:1fr}
+  .open figure{min-height:clamp(300px,80vw,600px)}
+  .open .say{padding:44px var(--gutter) 64px}
+  .open h1{font-size:clamp(50px,14vw,84px)}
+  .open .lead{margin:18px 0 28px}
+  .plan form{gap:40px;margin-top:32px}
+  .fit{padding:32px 28px}
+  .who div #p-note{margin-top:10px}
+  /* iPhones draw date fields at their own width and centre the text unless told not to */
+  .who [type=date]{-webkit-appearance:none;appearance:none}
+  .who ::-webkit-date-and-time-value{text-align:left}
+}
+@media(max-width:600px){
+  .menus,.who,.set{grid-template-columns:1fr}
+  .who .full{grid-column:auto}
+  .send{flex-direction:column;align-items:stretch;gap:14px}
+  .set{gap:44px;margin-top:32px}
+  .set img{aspect-ratio:5/4}
+  .set h3{margin-top:18px}
+}

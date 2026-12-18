@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu and prices | Lam</title>
+<meta name="description" content="The full menu at Lam: small plates, charcoal grill, pho and noodle bowls, vegetables, sweets and drinks, with prices and dietary notes.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lam">
+<meta property="og:title" content="Menu and prices | Lam">
+<meta property="og:description" content="The full menu at Lam: small plates, charcoal grill, pho and noodle bowls, vegetables, sweets and drinks, with prices and dietary notes.">
+<meta property="og:image" content="images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dining room with a hand-painted blue and white tile mural and kumquat trees">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f6fb">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='23' fill='%232445b0'/%3E%3Cpath fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' d='M11 28c4-7 9-7 13 0s9 7 13 0'/%3E%3Ccircle cx='31' cy='15' r='4.500' fill='%23f7a325'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Viaoda+Libre&display=swap">
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <nav id="nav" aria-label="Main">
+      <a href="menu.html" aria-current="page">Menu</a>
+      <a href="tasting.html">Six plates</a>
+      <a href="story.html">Story</a>
+      <a href="private-dining.html">Private dining</a>
+      <a class="call" href="tel:+15555550167">(555) 555-0167</a>
+    </nav>
+    <a class="brand" href="index.html" aria-label="Lam, home"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.500" fill="#fff" stroke="#2445b0" stroke-width="2"/><circle cx="24" cy="24" r="17.500" fill="none" stroke="#2445b0" stroke-width="1"/><path fill="none" stroke="#2445b0" stroke-width="2.600" stroke-linecap="round" d="M13 27c3.500-6 7.500-6 11 0s7.500 6 11 0"/><circle cx="30" cy="17.500" r="3.200" fill="#f7a325"/></svg>Lam</a>
+    <div class="side">
+      <a href="tel:+15555550167">(555) 555-0167</a>
+      <a class="btn" href="reserve.html">Reserve<span>&nbsp;a table</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="title">
+    <div class="wrap">
+      <h1>The menu</h1>
+      <p class="lead">Everything is made to share and comes out when it is ready. Two or three plates each is about right.</p>
+    </div>
+  </section>
+  <section class="card">
+    <div class="wrap">
+      <aside>
+        <figure id="show"><img src="images/plate-prawns.webp" width="1000" height="1000" alt="Three glazed river prawns with halved kumquats and herbs" fetchpriority="high"><figcaption>River prawns, kumquat caramel</figcaption></figure>
+        <nav aria-label="Menu sections">
+          <a href="#small-plates">Small plates</a>
+          <a href="#from-the-charcoal">From the charcoal</a>
+          <a href="#bowls">Bowls</a>
+          <a href="#vegetables">Vegetables</a>
+          <a href="#sweet">Sweet</a>
+          <a href="#drinks">Drinks</a>
+        </nav>
+      </aside>
+      <div class="list">
+        <fieldset class="diet">
+          <legend>Show only dishes that are</legend>
+          <label><input type="checkbox" value="v"><span>Vegetarian</span></label>
+          <label><input type="checkbox" value="g"><span>Made without gluten</span></label>
+          <label><input type="checkbox" value="-n"><span>Made without nuts</span></label>
+          <p id="count" role="status">22 dishes and drinks</p>
+        </fieldset>
+        <section id="small-plates">
+          <h2>Small plates</h2>
+          <ul>
+            <li data-tags="g">
+              <h3>Crisp rice pancake</h3><b>$14</b>
+              <p>Pork, prawns, bean sprouts and a basket of leaves to wrap it in. <small>No gluten</small></p>
+            </li>
+            <li data-tags="vgn">
+              <h3>Summer rolls</h3><b>$12</b>
+              <p>Tofu, green mango and six herbs, with warm peanut sauce. <small>Vegetarian, No gluten, Nuts</small></p>
+            </li>
+            <li data-tags="">
+              <h3>Salt and pepper squid</h3><b>$16</b>
+              <p>Fried quickly and hot, with young green pepper and lime.</p>
+            </li>
+            <li data-tags="gn">
+              <h3>Beef in betel leaf</h3><b>$15</b>
+              <p>Rolled, grilled, brushed with spring onion oil and peanuts. <small>No gluten, Nuts</small></p>
+            </li>
+          </ul>
+        </section>
+        <section id="from-the-charcoal">
+          <h2>From the charcoal</h2>
+          <ul>
+            <li data-tags="g"><img src="images/plate-prawns.webp" width="1000" height="1000" alt="" class="thumb" loading="lazy">
+              <h3><button type="button" data-pic="prawns" data-alt="Three glazed river prawns with halved kumquats and herbs">River prawns, kumquat caramel</button></h3><b>$24</b>
+              <p>Grilled in the shell, then glazed with kumquat and fish sauce until they shine. <small>No gluten</small></p>
+            </li>
+            <li data-tags="gn"><img src="images/plate-fish.webp" width="1000" height="1000" alt="" class="thumb" loading="lazy">
+              <h3><button type="button" data-pic="fish" data-alt="Golden turmeric fish under a tangle of dill with peanuts">Turmeric fish with dill</button></h3><b>$28</b>
+              <p>White fish, a whole bunch of dill, roasted peanuts. A Hanoi favourite. <small>No gluten, Nuts</small></p>
+            </li>
+            <li data-tags="">
+              <h3>Lemongrass pork chop</h3><b>$26</b>
+              <p>Broken rice, pickles and a soft egg.</p>
+            </li>
+            <li data-tags="">
+              <h3>Five-spice duck</h3><b>$32</b>
+              <p>Half a duck, crisp skin, pickled mustard greens. Good for two.</p>
+            </li>
+          </ul>
+        </section>
+        <section id="bowls">
+          <h2>Bowls</h2>
+          <ul>
+            <li data-tags="g"><img src="images/plate-pho.webp" width="1000" height="1000" alt="" class="thumb" loading="lazy">
+              <h3><button type="button" data-pic="pho" data-alt="A bowl of pho with short rib, herbs and red chili">Short rib pho</button></h3><b>$22</b>
+              <p>Sixteen-hour broth, rosy short rib, fresh rice noodles. <small>No gluten</small></p>
+            </li>
+            <li data-tags="">
+              <h3>Crab and tomato noodle soup</h3><b>$21</b>
+              <p>Field crab, ripe tomato, tofu and shredded greens.</p>
+            </li>
+            <li data-tags="vg">
+              <h3>Mushroom pho</h3><b>$19</b>
+              <p>Charred ginger and daikon broth with four kinds of mushroom. <small>Vegetarian, No gluten</small></p>
+            </li>
+          </ul>
+        </section>
+        <section id="vegetables">
+          <h2>Vegetables</h2>
+          <ul>
+            <li data-tags="vg"><img src="images/plate-salad.webp" width="1000" height="1000" alt="" class="thumb" loading="lazy">
+              <h3><button type="button" data-pic="salad" data-alt="Pink pomelo and banana blossom salad with mint and crisp shallots">Pomelo and banana blossom</button></h3><b>$15</b>
+              <p>Pink pomelo, mint, toasted coconut and crisp shallots. <small>Vegetarian, No gluten</small></p>
+            </li>
+            <li data-tags="v"><img src="images/plate-lotus.webp" width="1000" height="1000" alt="" class="thumb" loading="lazy">
+              <h3><button type="button" data-pic="lotus" data-alt="Caramelised lotus root slices with glossy mushrooms">Caramelised lotus root</button></h3><b>$18</b>
+              <p>King oyster mushrooms, green peppercorns, dark soy caramel. <small>Vegetarian</small></p>
+            </li>
+            <li data-tags="vg">
+              <h3>Morning glory with garlic</h3><b>$11</b>
+              <p>A very hot pan and about forty seconds. <small>Vegetarian, No gluten</small></p>
+            </li>
+            <li data-tags="vg">
+              <h3>Jasmine rice</h3><b>$4</b>
+              <p>Steamed in clay pots through the evening. <small>Vegetarian, No gluten</small></p>
+            </li>
+          </ul>
+        </section>
+        <section id="sweet">
+          <h2>Sweet</h2>
+          <ul>
+            <li data-tags="v"><img src="images/plate-coconut.webp" width="1000" height="1000" alt="" class="thumb" loading="lazy">
+              <h3><button type="button" data-pic="coconut" data-alt="White coconut cream with candied kumquat slices">Coconut cream, candied kumquat</button></h3><b>$12</b>
+              <p>Cold and smooth, with pandan crumble. <small>Vegetarian</small></p>
+            </li>
+            <li data-tags="vg">
+              <h3>Black sesame dumplings</h3><b>$11</b>
+              <p>Warm, in ginger syrup. <small>Vegetarian, No gluten</small></p>
+            </li>
+            <li data-tags="vg">
+              <h3>Coffee flan</h3><b>$10</b>
+              <p>Made with our own dark roast. <small>Vegetarian, No gluten</small></p>
+            </li>
+          </ul>
+        </section>
+        <section id="drinks">
+          <h2>Drinks</h2>
+          <ul>
+            <li data-tags="vg">
+              <h3>Kumquat and basil cooler</h3><b>$9</b>
+              <p>Ask for gin and it is $14. <small>Vegetarian, No gluten</small></p>
+            </li>
+            <li data-tags="vg">
+              <h3>Iced lotus tea</h3><b>$6</b>
+              <p>Green tea scented with lotus overnight. <small>Vegetarian, No gluten</small></p>
+            </li>
+            <li data-tags="vg">
+              <h3>Salted lime soda</h3><b>$6</b>
+              <p>Sharp, salty and very cold. <small>Vegetarian, No gluten</small></p>
+            </li>
+            <li data-tags="vg">
+              <h3>Phin coffee</h3><b>$7</b>
+              <p>Dripped at the table, over ice with condensed milk. <small>Vegetarian, No gluten</small></p>
+            </li>
+          </ul>
+        </section>
+        <p class="note">Our kitchen handles nuts, shellfish, wheat and fish sauce every day. Tell us about any allergy before you order. A 10% service charge goes to the whole team.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="close">
+    <img src="images/feast.webp" width="2560" height="1440" alt="" loading="lazy">
+    <div class="wrap">
+      <h2>Found your dinner?</h2>
+      <p>Most tables for two open up a week ahead. Larger ones go first, so book those early.</p>
+      <a class="btn" href="reserve.html">Reserve a table</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html" aria-label="Lam, home"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.500" fill="#fff" stroke="#2445b0" stroke-width="2"/><circle cx="24" cy="24" r="17.500" fill="none" stroke="#2445b0" stroke-width="1"/><path fill="none" stroke="#2445b0" stroke-width="2.600" stroke-linecap="round" d="M13 27c3.500-6 7.500-6 11 0s7.500 6 11 0"/><circle cx="30" cy="17.500" r="3.200" fill="#f7a325"/></svg>Lam</a>
+        <p>Modern Vietnamese cooking, served on blue and white plates painted by hand.</p>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <ul><li>42 Kiln Street, Old Market</li><li><a href="tel:+15555550167">(555) 555-0167</a></li><li><a href="mailto:table@lamdining.example">table@lamdining.example</a></li></ul>
+      </div>
+      <div>
+        <h2>Open</h2>
+        <ul><li>Wednesday to Monday, 5 to 10:30&nbsp;pm</li><li>Weekend lunch, 11:30 am to 2:30&nbsp;pm</li><li>Closed on Tuesdays</li></ul>
+      </div>
+      <div>
+        <h2>Look around</h2>
+        <ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="tasting.html">Six plates</a></li>
+          <li><a href="story.html">Story</a></li>
+          <li><a href="private-dining.html">Private dining</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="end">
+      <p>© 2026 Lam</p>
+      <p>Like this design? <a href="https://ndtify.com" target="_blank" rel="noopener">Get yours built by NDTify</a></p>
+    </div>
+  </div>
+</footer>
+<script src="js/common.js" defer></script>
+<script src="js/menu.js" defer></script>
+</body>
+</html>

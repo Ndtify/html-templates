@@ -1,0 +1,57 @@
+/* Booking */
+.book{display:grid;grid-template-columns:1.75fr 1fr;gap:clamp(48px,5.5vw,80px);align-items:start}
+.book fieldset{margin:0 0 64px;padding:0;border:0}
+.book legend{padding:0;margin-bottom:20px;font:400 36px/1.15 var(--display)}
+.kinds{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.kinds h3{grid-column:1/-1}.kinds+.kinds{margin-top:30px}
+.kinds label,.slots label{position:relative;cursor:pointer}
+.kinds input,.slots input{position:absolute;inset:0;height:100%;min-height:0;opacity:0;cursor:pointer}
+.kinds span{display:block;height:100%;padding:18px 20px;border-radius:20px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);transition:box-shadow .2s,background .2s}
+.kinds b{display:block;font-weight:600;line-height:1.35}.kinds small{font-size:15px;font-weight:500;color:var(--soft);font-variant-numeric:tabular-nums}
+.kinds input:hover+span{background:var(--mist)}
+.kinds input:checked+span{background:var(--celadon);box-shadow:inset 0 0 0 2px var(--jade-2)}
+.kinds input:checked+span small{color:var(--ink)}
+.slots input:focus-visible+span,.kinds input:focus-visible+span{outline:3px solid var(--lotus);outline-offset:3px}
+label[for=date],label[for=therapist]{display:block}
+#date{max-width:280px;margin-top:7px}
+#therapist{max-width:420px;margin-top:7px}label[for=therapist]{margin-top:28px}
+.note{margin:8px 0 22px;font-size:15px;color:var(--soft)}
+.slots{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.slots span{display:grid;place-items:center;min-height:50px;white-space:nowrap;border-radius:99px;background:#fff;font-size:15px;box-shadow:inset 0 0 0 1px var(--line)}
+.slots input:disabled{cursor:not-allowed}.slots input:disabled+span{color:#6f8680;background:var(--mist);text-decoration:line-through}
+.slots input:checked+span{background:var(--jade);color:#fff;box-shadow:none}
+.you{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.you legend,.you .full{grid-column:1/-1}.you label{display:block;margin-bottom:7px}
+.book .fields>:last-child{margin-bottom:0}
+[aria-invalid=true]{border-color:var(--lotus);box-shadow:0 0 0 1px var(--lotus)}
+.sum{position:sticky;top:120px;padding:38px 34px;border-radius:32px;background:linear-gradient(180deg,var(--celadon),#eaf4f0);box-shadow:inset 0 1px 0 #fff,var(--shade)}
+.sum h2{font-size:34px}
+.sum dl{margin:22px 0}
+.sum dl div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid #bdd6cc}
+.sum dt{color:#3c5a54}.sum dd{margin:0;text-align:right;font-weight:600}
+.sum .total{align-items:baseline}.sum .total dd{font:400 40px/1 var(--display)}
+.sum .btn{width:100%}.sum p{margin-top:16px;font-size:15px;color:#3c5a54}
+.sum .err{margin:0 0 14px;color:#9d2450;font-weight:600}.sum .err:empty{display:none}
+.sum .done p{font-size:17px}.sum .done .btn{margin-top:24px}
+.sum [hidden]{display:none}
+.reach{background:var(--blush)}
+.reach .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(48px,7vw,104px);align-items:center}
+.reach .lead{margin-top:14px;color:#65505a}
+.reach dl{margin:0}.reach dl div{display:grid;grid-template-columns:110px 1fr;gap:20px;align-items:baseline;padding:18px 0;border-top:1px solid #efcfd9}
+.reach dt{color:#65505a}.reach dd{margin:0;font:400 25px/1.3 var(--display)}
+@media(max-width:900px){
+  .book,.reach .wrap{grid-template-columns:minmax(0,1fr)}
+  .book fieldset{margin-bottom:48px}.book legend{font-size:31px}
+  .sum{position:static}
+  .reach .wrap{gap:32px}
+}
+@media(max-width:560px){
+  .kinds{grid-template-columns:minmax(0,1fr);gap:8px}
+  .kinds span{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:15px 18px;border-radius:16px}
+  .kinds small{flex:none;text-align:right}
+  #date,#therapist{max-width:none}
+  .slots{grid-template-columns:repeat(4,1fr)}
+  .you{grid-template-columns:minmax(0,1fr)}
+  .sum{padding:30px 24px}
+  .reach dl div{grid-template-columns:minmax(0,1fr);gap:2px}.reach dd{font-size:22px}
+}

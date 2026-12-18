@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a visit | Nacre Spa</title>
+<meta name="description" content="Choose a treatment, a day and a time at Nacre Spa. Open Tuesday to Sunday, 9 am to 8 pm.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nacre Spa">
+<meta property="og:title" content="Book a visit | Nacre Spa">
+<meta property="og:description" content="Choose a treatment, a day and a time at Nacre Spa. Open Tuesday to Sunday, 9 am to 8 pm.">
+<meta property="og:image" content="images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="White orchids floating in a mother-of-pearl bowl">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2a0817">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%232a0817'/%3E%3Cpath fill='%23f9d3e2' d='M20 8C12 8 7 14 7 20.500c0 3.500 3 6.200 7.600 7.700L16.500 31h7l1.900-2.800C30 26.700 33 24 33 20.500 33 14 28 8 20 8Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=Figtree:wght@400..700&display=swap">
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Nacre Spa, home"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="n1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".3" stop-color="#f9d3e2"/><stop offset=".55" stop-color="#cfeee3"/><stop offset=".8" stop-color="#d9d2fa"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><path fill="url(#n1)" d="M20 4C9 4 2 12.500 2 21.500c0 4.800 4.200 8.600 10.500 10.700L15 36h10l2.500-3.800C33.800 30.100 38 26.300 38 21.500 38 12.500 31 4 20 4Z"/><path fill="none" stroke="#5a1936" stroke-width="1.300" stroke-linecap="round" d="M20 33V8M17 33 10.500 10.500M23 33l6.500-22.500M14.500 32 5.500 17M25.500 32l9-15"/></svg>Nacre Spa</a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 28 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 3h24M2 10h24M2 17h24"/></svg></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="treatments.html">Treatments</a>
+      <a href="about.html">About</a>
+      <a href="journal.html">Journal</a>
+      <a class="btn" href="book.html" aria-current="page">Book a visit</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="open">
+    <img src="images/room.webp" width="2100" height="1400" alt="" fetchpriority="high">
+    <div class="wrap"><h1>Book a visit</h1><p>Choose a treatment, a day and a time. You pay at the spa, after your visit.</p></div>
+  </section>
+  <section class="band">
+    <form class="wrap book" id="book" novalidate>
+      <div class="fields">
+        <fieldset>
+          <legend>Treatment</legend>
+          <div class="kinds" role="group" aria-labelledby="k-Face">
+            <h3 id="k-Face">Face</h3>
+            <label><input type="radio" name="treatment" value="pearl-facial" data-name="The Pearl Facial" data-time="75 min" data-price="145" checked><span><b>The Pearl Facial</b><small>75 min, $145</small></span></label>
+            <label><input type="radio" name="treatment" value="lotus-facial" data-name="Lotus Calm Facial" data-time="60 min" data-price="120"><span><b>Lotus Calm Facial</b><small>60 min, $120</small></span></label>
+            <label><input type="radio" name="treatment" value="green-tea-facial" data-name="Green Tea Clear Facial" data-time="60 min" data-price="115"><span><b>Green Tea Clear Facial</b><small>60 min, $115</small></span></label>
+          </div>
+          <div class="kinds" role="group" aria-labelledby="k-Body">
+            <h3 id="k-Body">Body</h3>
+            <label><input type="radio" name="treatment" value="warm-oil" data-name="Warm Oil Massage" data-time="60 min" data-price="110"><span><b>Warm Oil Massage</b><small>60 min, $110</small></span></label>
+            <label><input type="radio" name="treatment" value="river-stone" data-name="River Stone Massage" data-time="90 min" data-price="170"><span><b>River Stone Massage</b><small>90 min, $170</small></span></label>
+            <label><input type="radio" name="treatment" value="salt-polish" data-name="Sea Salt and Ginger Polish" data-time="45 min" data-price="85"><span><b>Sea Salt and Ginger Polish</b><small>45 min, $85</small></span></label>
+          </div>
+          <div class="kinds" role="group" aria-labelledby="k-Water">
+            <h3 id="k-Water">Water</h3>
+            <label><input type="radio" name="treatment" value="hair-wash" data-name="Herbal Hair Wash" data-time="50 min" data-price="70"><span><b>Herbal Hair Wash</b><small>50 min, $70</small></span></label>
+            <label><input type="radio" name="treatment" value="milk-bath" data-name="Lotus Milk Bath" data-time="45 min" data-price="95"><span><b>Lotus Milk Bath</b><small>45 min, $95</small></span></label>
+            <label><input type="radio" name="treatment" value="foot-soak" data-name="Copper Basin Foot Soak" data-time="40 min" data-price="55"><span><b>Copper Basin Foot Soak</b><small>40 min, $55</small></span></label>
+          </div>
+          <div class="kinds" role="group" aria-labelledby="k-Journeys">
+            <h3 id="k-Journeys">Journeys</h3>
+            <label><input type="radio" name="treatment" value="half-day" data-name="Half Day for One" data-time="3 hr 30 min" data-price="340"><span><b>Half Day for One</b><small>3 hr 30 min, $340</small></span></label>
+            <label><input type="radio" name="treatment" value="side-by-side" data-name="Side by Side" data-time="2 hr" data-price="320"><span><b>Side by Side</b><small>2 hr, $320</small></span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Day and time</legend>
+          <label for="date">Date</label>
+          <input id="date" name="date" type="date" required aria-describedby="date-note">
+          <p class="note" id="date-note">We are closed on Mondays.</p>
+          <div class="slots" role="group" aria-label="Time">
+            <label><input type="radio" name="time" value="9:00 am"><span>9:00 am</span></label>
+            <label><input type="radio" name="time" value="10:30 am"><span>10:30 am</span></label>
+            <label><input type="radio" name="time" value="12:00 pm" checked><span>12:00 pm</span></label>
+            <label><input type="radio" name="time" value="1:30 pm"><span>1:30 pm</span></label>
+            <label><input type="radio" name="time" value="3:00 pm"><span>3:00 pm</span></label>
+            <label><input type="radio" name="time" value="4:30 pm"><span>4:30 pm</span></label>
+            <label><input type="radio" name="time" value="6:00 pm"><span>6:00 pm</span></label>
+          </div>
+          <label for="therapist">Therapist (optional)</label>
+          <select id="therapist" name="therapist">
+            <option value="">No preference</option>
+            <option value="mai">Mai Tran, Wednesdays and Saturdays</option>
+            <option value="woman">A woman</option>
+            <option value="man">A man</option>
+          </select>
+        </fieldset>
+        <fieldset class="you">
+          <legend>Your details</legend>
+          <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+          <div class="full"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="full"><label for="more">Anything we should know? (optional)</label><textarea id="more" name="more" placeholder="Allergies, injuries, pregnancy, favourite pressure"></textarea></div>
+        </fieldset>
+      </div>
+      <aside class="sum" aria-live="polite">
+        <div class="ask">
+          <h2>Your visit</h2>
+          <dl>
+            <div><dt>Treatment</dt><dd id="s-name">The Pearl Facial</dd></div>
+            <div><dt>Length</dt><dd id="s-time">75 min</dd></div>
+            <div><dt>When</dt><dd id="s-when">Choose a date</dd></div>
+            <div><dt>Therapist</dt><dd id="s-who">No preference</dd></div>
+            <div class="total"><dt>To pay at the spa</dt><dd id="s-price">$145</dd></div>
+          </dl>
+          <p class="err" id="err" role="alert"></p>
+          <button class="btn">Request this time</button>
+          <p>Free to move or cancel up to 24 hours ahead.</p>
+        </div>
+        <div class="done" id="done" tabindex="-1" hidden>
+          <h2>Thank you, <span id="d-name"></span></h2>
+          <p id="d-text"></p>
+          <p>This is a demo form, so nothing was sent.</p>
+          <button class="btn" type="button" id="again">Make another request</button>
+        </div>
+      </aside>
+    </form>
+  </section>
+  <section class="reach band">
+    <div class="wrap">
+      <div><h2>Rather talk to someone?</h2><p class="lead">The front desk picks up from 9 am to 8 pm, Tuesday to Sunday.</p></div>
+      <dl>
+        <div><dt>Phone</dt><dd><a href="tel:+15555550118">(555) 555-0118</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:hello@nacrespa.example">hello@nacrespa.example</a></dd></div>
+        <div><dt>Address</dt><dd>18 Lantern Lane, Harbour Quarter</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html" aria-label="Nacre Spa, home"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="n2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".3" stop-color="#f9d3e2"/><stop offset=".55" stop-color="#cfeee3"/><stop offset=".8" stop-color="#d9d2fa"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><path fill="url(#n2)" d="M20 4C9 4 2 12.500 2 21.500c0 4.800 4.200 8.600 10.500 10.700L15 36h10l2.500-3.800C33.800 30.100 38 26.300 38 21.500 38 12.500 31 4 20 4Z"/><path fill="none" stroke="#5a1936" stroke-width="1.300" stroke-linecap="round" d="M20 33V8M17 33 10.500 10.500M23 33l6.500-22.500M14.500 32 5.500 17M25.500 32l9-15"/></svg>Nacre Spa</a>
+        <p>Facials, massage and herbal water rituals in nine quiet rooms beside the old harbour.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="treatments.html">Treatments and prices</a></li>
+          <li><a href="index.html#gift">Gift cards</a></li>
+          <li><a href="about.html">About the spa</a></li>
+          <li><a href="journal.html">Journal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Visit</h2>
+        <ul>
+          <li>18 Lantern Lane, Harbour Quarter</li>
+          <li>Tuesday to Sunday, 9 am to 8 pm</li>
+          <li>Closed on Mondays</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Talk to us</h2>
+        <ul>
+          <li><a href="tel:+15555550118">(555) 555-0118</a></li>
+          <li><a href="mailto:hello@nacrespa.example">hello@nacrespa.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="end">
+      <p>© 2026 Nacre Spa</p>
+      <p>Like this design? <a href="https://ndtify.com" target="_blank" rel="noopener">Get yours built by NDTify</a></p>
+    </div>
+  </div>
+</footer>
+<script src="js/common.js" defer></script>
+<script src="js/book.js" defer></script>
+</body>
+</html>

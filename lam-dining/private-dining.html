@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Private dining for 6 to 40 | Lam</title>
+<meta name="description" content="Private rooms and group menus at Lam for 6 to 40 people. See which room fits, what it costs, and send an enquiry.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lam">
+<meta property="og:title" content="Private dining for 6 to 40 | Lam">
+<meta property="og:description" content="Private rooms and group menus at Lam for 6 to 40 people. See which room fits, what it costs, and send an enquiry.">
+<meta property="og:image" content="images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dining room with a hand-painted blue and white tile mural and kumquat trees">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f6fb">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='23' fill='%232445b0'/%3E%3Cpath fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' d='M11 28c4-7 9-7 13 0s9 7 13 0'/%3E%3Ccircle cx='31' cy='15' r='4.500' fill='%23f7a325'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Viaoda+Libre&display=swap">
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/private.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <nav id="nav" aria-label="Main">
+      <a href="menu.html">Menu</a>
+      <a href="tasting.html">Six plates</a>
+      <a href="story.html">Story</a>
+      <a href="private-dining.html" aria-current="page">Private dining</a>
+      <a class="call" href="tel:+15555550167">(555) 555-0167</a>
+    </nav>
+    <a class="brand" href="index.html" aria-label="Lam, home"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.500" fill="#fff" stroke="#2445b0" stroke-width="2"/><circle cx="24" cy="24" r="17.500" fill="none" stroke="#2445b0" stroke-width="1"/><path fill="none" stroke="#2445b0" stroke-width="2.600" stroke-linecap="round" d="M13 27c3.500-6 7.500-6 11 0s7.500 6 11 0"/><circle cx="30" cy="17.500" r="3.200" fill="#f7a325"/></svg>Lam</a>
+    <div class="side">
+      <a href="tel:+15555550167">(555) 555-0167</a>
+      <a class="btn" href="reserve.html">Reserve<span>&nbsp;a table</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="open">
+    <figure><img src="images/private.webp" width="2100" height="1400" alt="Private room with a round table for twelve, a lazy susan and shelves of antique plates" fetchpriority="high"></figure>
+    <div class="say">
+      <h1>One big round table</h1>
+      <p class="lead">Birthdays, rehearsal dinners, the team that finally shipped it. From six people to the whole restaurant.</p>
+      <a class="btn" href="#plan">Plan a dinner</a>
+    </div>
+  </section>
+  <section class="plan band" id="plan">
+    <div class="wrap">
+      <h2>How many are you?</h2>
+      <form id="enquiry" novalidate>
+        <div class="size">
+          <label for="guests">Guests</label>
+          <output id="g-out" for="guests">12</output>
+          <input id="guests" name="guests" type="range" min="6" max="40" value="12">
+          <div class="ends" aria-hidden="true"><span>6</span><span>40</span></div>
+        </div>
+        <fieldset class="menus"><legend>Menu</legend>
+          <label><input type="radio" name="menu" value="68" checked><span><b>Family table, $68</b>Nine dishes in the middle of the table, all at once.</span></label>
+          <label><input type="radio" name="menu" value="95"><span><b>Six plates, $95</b>The tasting menu, one plate after another.</span></label>
+        </fieldset>
+        <div class="fit" aria-live="polite">
+          <h3 id="r-name">The Plate Room</h3>
+          <p id="r-text">A room of your own with one round table for twelve.</p>
+          <p class="sum"><b id="r-cost">$816</b> for food. Drinks and 10% service are extra.</p>
+        </div>
+        <div class="who">
+          <div class="full"><label for="p-name">Name</label><input id="p-name" name="name" autocomplete="name" required></div>
+          <div><label for="p-email">Email</label><input id="p-email" name="email" type="email" autocomplete="email" required></div>
+          <div><label for="p-date">Date you have in mind</label><input id="p-date" name="date" type="date" required></div>
+          <div class="full"><label for="p-more">What is the occasion? (optional)</label><textarea id="p-more" name="more"></textarea></div>
+          <div class="full send"><button class="btn">Send enquiry</button><p id="p-note" role="status"></p></div>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="rooms band">
+    <div class="wrap">
+      <h2>The rooms</h2>
+      <div class="set">
+        <figure><img src="images/sharing.webp" width="1200" height="1500" alt="Shared dishes on a glossy indigo turning centre" loading="lazy"><figcaption><h3>The Plate Room</h3><p>6 to 12 people. One table, one door, and Thu’s grandmother’s spare plates on the wall.</p></figcaption></figure>
+        <figure><img src="images/courtyard.webp" width="2100" height="1400" alt="Courtyard with kumquat trees" loading="lazy"><figcaption><h3>The courtyard</h3><p>13 to 24 people. Heaters and a glass roof for cooler months.</p></figcaption></figure>
+        <figure><img src="images/room.webp" width="2560" height="1440" alt="Main dining room with the crane mural" loading="lazy"><figcaption><h3>The whole house</h3><p>25 to 40 people. Yours for the night, on Tuesdays when we are closed to everyone else.</p></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html" aria-label="Lam, home"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.500" fill="#fff" stroke="#2445b0" stroke-width="2"/><circle cx="24" cy="24" r="17.500" fill="none" stroke="#2445b0" stroke-width="1"/><path fill="none" stroke="#2445b0" stroke-width="2.600" stroke-linecap="round" d="M13 27c3.500-6 7.500-6 11 0s7.500 6 11 0"/><circle cx="30" cy="17.500" r="3.200" fill="#f7a325"/></svg>Lam</a>
+        <p>Modern Vietnamese cooking, served on blue and white plates painted by hand.</p>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <ul><li>42 Kiln Street, Old Market</li><li><a href="tel:+15555550167">(555) 555-0167</a></li><li><a href="mailto:table@lamdining.example">table@lamdining.example</a></li></ul>
+      </div>
+      <div>
+        <h2>Open</h2>
+        <ul><li>Wednesday to Monday, 5 to 10:30&nbsp;pm</li><li>Weekend lunch, 11:30 am to 2:30&nbsp;pm</li><li>Closed on Tuesdays</li></ul>
+      </div>
+      <div>
+        <h2>Look around</h2>
+        <ul>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="tasting.html">Six plates</a></li>
+          <li><a href="story.html">Story</a></li>
+          <li><a href="private-dining.html">Private dining</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="end">
+      <p>© 2026 Lam</p>
+      <p>Like this design? <a href="https://ndtify.com" target="_blank" rel="noopener">Get yours built by NDTify</a></p>
+    </div>
+  </div>
+</footer>
+<script src="js/common.js" defer></script>
+<script src="js/private.js" defer></script>
+</body>
+</html>

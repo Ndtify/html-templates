@@ -1,0 +1,45 @@
+/* Booking */
+.book{display:grid;grid-template-columns:1.7fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.book fieldset{margin:0 0 56px;padding:0;border:0}
+.book legend{padding:0;margin-bottom:20px;font:500 clamp(28px,2.6vw,36px)/1.15 var(--display);font-variation-settings:var(--fine)}
+.open>img{object-position:50% 62%}
+.kinds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px}
+.kinds h3{grid-column:1/-1}.kinds+.kinds{margin-top:28px}
+.kinds label,.slots label{position:relative;cursor:pointer}
+.kinds input,.slots input{position:absolute;inset:0;height:100%;min-height:0;opacity:0;cursor:pointer}
+.kinds span{display:block;height:100%;padding:18px 20px;border-radius:16px;background:#fff;box-shadow:inset 0 0 0 1px #dccdd6;transition:box-shadow .2s}
+.kinds b{display:block;font-weight:600;font-size:17px}.kinds small{font-size:15px;font-weight:500;color:var(--soft)}
+.kinds input:hover+span{box-shadow:inset 0 0 0 1px var(--lacquer-3)}
+.kinds input:checked+span{background:var(--nacre);box-shadow:inset 0 0 0 2px var(--lacquer-3),0 14px 26px -18px rgba(42,8,23,.7)}
+.kinds input:checked+span small{color:var(--ink)}
+.slots input:focus-visible+span,.kinds input:focus-visible+span{outline:3px solid var(--lotus);outline-offset:3px}
+label[for=date],label[for=therapist]{display:block}
+#therapist{max-width:420px;margin-top:6px}label[for=therapist]{margin-top:26px}
+#date{max-width:280px;margin-top:6px}
+.note{margin:8px 0 22px;font-size:15px;color:var(--soft)}
+.slots{display:flex;flex-wrap:wrap;gap:10px}
+.slots span{display:grid;place-items:center;min-width:104px;min-height:48px;padding:0 16px;border-radius:99px;background:#fff;font-size:16px;box-shadow:inset 0 0 0 1px #dccdd6}
+.slots input:disabled{cursor:not-allowed}.slots input:disabled+span{color:#8a7782;background:#efe8ed;text-decoration:line-through}
+.slots input:checked+span{background:var(--lacquer);color:#fff;box-shadow:none}
+.you{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.you legend{grid-column:1/-1}.you .full{grid-column:1/-1}.you label{display:block;margin-bottom:6px}
+.book .fields>:last-child{margin-bottom:0}
+[aria-invalid=true]{border-color:var(--lotus);box-shadow:0 0 0 1px var(--lotus)}
+.sum{position:sticky;top:104px;padding:34px 32px;border-radius:26px;color:var(--on-dark);background:linear-gradient(160deg,#6b2342,#34091d 50%,#4a1430);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),var(--shade)}
+.sum h2{font-size:34px}
+.sum dl{margin:22px 0}
+.sum dl div{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.sum dd,.kinds small{font-variant-numeric:tabular-nums}
+.sum dt{color:var(--on-dark-soft)}.sum dd{margin:0;text-align:right;font-weight:600}
+.sum .total{align-items:baseline}.sum .total dd{flex:none;font:500 38px/1 var(--display);font-variation-settings:var(--fine)}
+.sum .btn{width:100%}.sum p{margin-top:16px;font-size:15px;color:var(--on-dark-soft)}
+.sum .err{margin:0 0 14px;color:#ffd0e0;font-weight:600}.sum .err:empty{display:none}
+.sum .done p{font-size:17px}.sum .done .btn{margin-top:24px}
+.sum [hidden]{display:none}
+.reach{background:#f7dbe6}
+.reach .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(28px,6vw,88px);align-items:center}
+.reach .lead{margin-top:14px;color:#5f3a4b}
+.reach dl{margin:0}.reach dl div{display:grid;grid-template-columns:110px 1fr;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid #e3b4c7}
+.reach dt{color:#5f3a4b}.reach dd{margin:0;font:500 clamp(20px,1.9vw,26px)/1.3 var(--display);font-variation-settings:var(--fine);overflow-wrap:anywhere}
+@media(max-width:900px){.book,.reach .wrap{grid-template-columns:minmax(0,1fr)}.sum{position:static}}
+@media(max-width:560px){.you{grid-template-columns:minmax(0,1fr)}.reach dl div{grid-template-columns:1fr;gap:2px}}
