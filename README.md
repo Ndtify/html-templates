@@ -2,13 +2,13 @@
 
 Static demo sites in plain HTML, CSS and JavaScript. No framework, no build step.
 
-| Folder | Demo | Pages |
+| Live demo | About | Pages |
 |---|---|---|
-| `nacre-spa` | Nacre Spa, day spa | 7 |
-| `serein-spa` | Serein Spa, day spa in fresh, light colours | 7 |
-| `lam-dining` | Lam Dining, restaurant | 6 |
+| [nacre-spa](https://ndtify.github.io/html-templates/nacre-spa/) | Nacre Spa, day spa | 7 |
+| [serein-spa](https://ndtify.github.io/html-templates/serein-spa/) | Serein Spa, day spa in fresh, light colours | 7 |
+| [lam-dining](https://ndtify.github.io/html-templates/lam-dining/) | Lam Dining, restaurant | 6 |
 
-## View
+## Run it locally
 
 Open `index.html` in any folder, or serve the whole project:
 
