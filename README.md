@@ -1,21 +1,21 @@
-# HTML templates by NDTify
+# Websites by NDTify
 
-Static demo sites in plain HTML, CSS and JavaScript. No framework, no build step.
+These demo websites are designed and built by **[NDTify](https://ndtify.com)**. Open one and click around: the menus, filters and booking forms all work.
 
 | Live demo | About | Pages |
 |---|---|---|
-| [nacre-spa](https://ndtify.github.io/html-templates/nacre-spa/) | Nacre Spa, day spa | 7 |
-| [serein-spa](https://ndtify.github.io/html-templates/serein-spa/) | Serein Spa, day spa in fresh, light colours | 7 |
-| [lam-dining](https://ndtify.github.io/html-templates/lam-dining/) | Lam Dining, restaurant | 6 |
+| [Nacre Spa](https://ndtify.github.io/html-templates/nacre-spa/) | Day spa | 7 |
+| [Serein Spa](https://ndtify.github.io/html-templates/serein-spa/) | Day spa in fresh, light colours | 7 |
+| [Lam Dining](https://ndtify.github.io/html-templates/lam-dining/) | Restaurant | 6 |
 
-## Run it locally
+## Want a website like these?
 
-Open `index.html` in any folder, or serve the whole project:
+Visit **[ndtify.com](https://ndtify.com)** and tell us about your business.
 
-```
-python3 -m http.server 8000
-```
+## About the code
 
-Then go to `http://localhost:8000/serein-spa/`.
+Plain HTML, CSS and JavaScript, with no framework and no build step. Every design works on phones, tablets and desktops.
 
 Names, prices, reviews and contact details in the demos are made up. Forms do not send anything.
+
+© 2026 [NDTify](https://ndtify.com)
