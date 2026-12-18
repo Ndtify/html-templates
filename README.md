@@ -18,13 +18,4 @@ python3 -m http.server 8000
 
 Then go to `http://localhost:8000/serein-spa/`.
 
-## Check
-
-```
-node tools/kiem.mjs serein-spa            # every screen size
-node tools/kiem.mjs serein-spa --desktop  # desktop only
-```
-
-Needs Node 22 or later and Google Chrome. It looks for overflow, broken images and links, unused files, missing tags and script errors.
-
 Names, prices, reviews and contact details in the demos are made up. Forms do not send anything.
